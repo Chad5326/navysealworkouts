@@ -1,0 +1,1936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NAVY SEAL WORKOUTS // SEAL-Designed Training & Nutrition</title>
+  <meta name="description" content="The most personalized training and nutrition system ever built around Navy SEAL principles. Your body. Your goal. Your life." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg:       #091625;
+      --surface:  #0d1f38;
+      --surface2: #112844;
+      --border:   #1c3454;
+      --border-hi:#2a4e7a;
+      --white:    #ffffff;
+      --body:     #8ba8c4;
+      --dim:      #4a6a8a;
+      --gold:     #c8a020;
+      --gold-hi:  #e8bc30;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--bg);
+      color: var(--white);
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* ── TOPO BACKGROUND ── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(ellipse 120% 80% at 60% 40%, rgba(17,40,68,0.5) 0%, transparent 70%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='800'%3E%3Cg fill='none' stroke='%231a3a5c' stroke-width='1' opacity='0.18'%3E%3Ccircle cx='400' cy='400' r='80'/%3E%3Ccircle cx='400' cy='400' r='160'/%3E%3Ccircle cx='400' cy='400' r='240'/%3E%3Ccircle cx='400' cy='400' r='320'/%3E%3Ccircle cx='400' cy='400' r='400'/%3E%3Ccircle cx='400' cy='400' r='480'/%3E%3Ccircle cx='400' cy='400' r='560'/%3E%3Ccircle cx='400' cy='400' r='640'/%3E%3Ccircle cx='400' cy='400' r='720'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: cover, 900px 900px;
+      background-position: center, 70% 30%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    section, nav, footer, div { position: relative; z-index: 1; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 500;
+      background: rgba(9,22,37,0.96);
+      border-bottom: 1px solid var(--border);
+      padding: 0 40px;
+      height: 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      backdrop-filter: blur(10px);
+    }
+
+    .nav-logo {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .nav-logo-top {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.55rem;
+      font-weight: 600;
+      letter-spacing: 3px;
+      color: var(--dim);
+      text-transform: uppercase;
+    }
+
+    .nav-logo-main {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.6rem;
+      letter-spacing: 4px;
+      color: var(--white);
+      line-height: 1;
+    }
+
+    .nav-logo-main span { color: var(--gold); }
+
+    .nav-links {
+      display: flex;
+      gap: 36px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--body);
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--white); }
+
+    .nav-cta {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: var(--white);
+      text-decoration: none;
+      border: 2px solid var(--white);
+      padding: 9px 22px;
+      text-transform: uppercase;
+      transition: all 0.2s;
+    }
+
+    .nav-cta:hover {
+      background: var(--white);
+      color: var(--bg);
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 0 0 80px 80px;
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(to right, rgba(9,22,37,0.85) 40%, rgba(9,22,37,0.2) 100%),
+        linear-gradient(to top, rgba(9,22,37,0.9) 0%, rgba(9,22,37,0.1) 50%),
+        url('https://images.pexels.com/photos/8692269/pexels-photo-8692269.jpeg?auto=compress&cs=tinysrgb&w=1600&q=80') center/cover no-repeat;
+    }
+
+    .hero-eyebrow {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 6px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(5rem, 14vw, 11rem);
+      color: var(--white);
+      letter-spacing: 6px;
+      line-height: 0.9;
+      margin-bottom: 28px;
+    }
+
+    .hero-body {
+      font-size: 1rem;
+      color: var(--body);
+      line-height: 1.8;
+      max-width: 520px;
+      margin-bottom: 40px;
+    }
+
+    .hero-body strong { color: var(--white); }
+
+    .hero-ctas {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      text-decoration: none;
+      background: var(--white);
+      color: var(--bg);
+      padding: 16px 36px;
+      border: 2px solid var(--white);
+      transition: all 0.2s;
+      cursor: pointer;
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--white);
+    }
+
+    .btn-outline {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      text-decoration: none;
+      background: transparent;
+      color: var(--white);
+      padding: 16px 36px;
+      border: 2px solid var(--white);
+      transition: all 0.2s;
+      cursor: pointer;
+      display: inline-block;
+    }
+
+    .btn-outline:hover {
+      background: var(--white);
+      color: var(--bg);
+    }
+
+    /* ── INTRO BAND ── */
+    .intro-band {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 80px 80px;
+    }
+
+    .intro-band h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      letter-spacing: 4px;
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+
+    .intro-band p {
+      font-size: 1rem;
+      color: var(--body);
+      line-height: 1.8;
+      max-width: 760px;
+    }
+
+    .intro-band p strong { color: var(--white); }
+
+    /* ── SECTION BASE ── */
+    .section {
+      padding: 80px;
+    }
+
+    .section-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 5px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      letter-spacing: 4px;
+      color: var(--white);
+      margin-bottom: 16px;
+      line-height: 1;
+    }
+
+    .section-body {
+      font-size: 1rem;
+      color: var(--body);
+      line-height: 1.8;
+      max-width: 640px;
+    }
+
+    /* ── IMAGE CARDS (Navy.com style) ── */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      margin-top: 40px;
+    }
+
+    .img-card {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 3/2;
+      cursor: pointer;
+    }
+
+    .img-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+      display: block;
+    }
+
+    .img-card:hover img { transform: scale(1.04); }
+
+    .img-card-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(9,22,37,0.92) 0%, rgba(9,22,37,0.2) 50%, transparent 100%);
+      transition: background 0.3s;
+    }
+
+    .img-card:hover .img-card-overlay {
+      background: linear-gradient(to top, rgba(9,22,37,0.95) 0%, rgba(9,22,37,0.4) 60%, rgba(9,22,37,0.1) 100%);
+    }
+
+    .img-card-label {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.2rem;
+      letter-spacing: 3px;
+      color: var(--white);
+      line-height: 1.2;
+    }
+
+    .img-card-sub {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 2px;
+      color: var(--body);
+      text-transform: uppercase;
+      margin-top: 4px;
+      display: none;
+    }
+
+    .img-card:hover .img-card-sub { display: block; }
+
+    /* ── CTA BAND ── */
+    .cta-band {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 80px;
+      text-align: center;
+    }
+
+    .cta-band h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      letter-spacing: 4px;
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+
+    .cta-band p {
+      font-size: 1rem;
+      color: var(--body);
+      max-width: 640px;
+      margin: 0 auto 36px;
+      line-height: 1.8;
+    }
+
+    /* ── ACCORDION (Navy.com style) ── */
+    .accordion {
+      margin-top: 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .acc-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .acc-header {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      padding: 28px 32px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .acc-header:hover { background: var(--surface2); }
+
+    .acc-icon {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--body);
+    }
+
+    .acc-icon svg {
+      width: 36px;
+      height: 36px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+    }
+
+    .acc-text { flex: 1; }
+
+    .acc-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.3rem;
+      letter-spacing: 3px;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .acc-sub {
+      font-size: 0.88rem;
+      color: var(--body);
+    }
+
+    .acc-toggle {
+      font-size: 1.8rem;
+      color: var(--border-hi);
+      font-weight: 300;
+      line-height: 1;
+      transition: transform 0.2s;
+      user-select: none;
+    }
+
+    .acc-item.open .acc-toggle { transform: rotate(45deg); }
+
+    .acc-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+      font-size: 0.95rem;
+      color: var(--body);
+      line-height: 1.8;
+      padding: 0 32px 0 104px;
+    }
+
+    .acc-item.open .acc-body {
+      max-height: 400px;
+      padding: 0 32px 28px 104px;
+    }
+
+    /* ── STEPS ── */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 3px;
+      margin-top: 48px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 40px 32px;
+    }
+
+    .step-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 4rem;
+      color: var(--border-hi);
+      line-height: 1;
+      margin-bottom: 16px;
+      letter-spacing: 2px;
+    }
+
+    .step-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.4rem;
+      letter-spacing: 3px;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .step-body {
+      font-size: 0.9rem;
+      color: var(--body);
+      line-height: 1.75;
+    }
+
+    /* ── PRICING ── */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3px;
+      margin-top: 48px;
+    }
+
+    .price-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 48px 36px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .price-card.featured {
+      background: var(--surface2);
+      border-color: var(--border-hi);
+    }
+
+    .price-badge {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 4px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .price-tier {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.8rem;
+      letter-spacing: 4px;
+      color: var(--white);
+      margin-bottom: 24px;
+    }
+
+    .price-amount {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 4.5rem;
+      color: var(--white);
+      line-height: 1;
+      letter-spacing: -1px;
+    }
+
+    .price-amount sup {
+      font-size: 2rem;
+      vertical-align: super;
+      color: var(--body);
+    }
+
+    .price-period {
+      font-size: 0.8rem;
+      color: var(--dim);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 6px;
+      margin-bottom: 6px;
+    }
+
+    .price-annual {
+      font-size: 0.8rem;
+      color: var(--gold);
+      letter-spacing: 1px;
+      margin-bottom: 32px;
+    }
+
+    .price-divider {
+      height: 1px;
+      background: var(--border);
+      margin-bottom: 24px;
+    }
+
+    .price-features {
+      list-style: none;
+      flex: 1;
+      margin-bottom: 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .price-features li {
+      font-size: 0.9rem;
+      color: var(--body);
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      line-height: 1.5;
+    }
+
+    .price-features li::before {
+      content: '—';
+      color: var(--border-hi);
+      flex-shrink: 0;
+    }
+
+    .price-features li.yes::before {
+      content: '✓';
+      color: var(--gold);
+    }
+
+    .price-features li.no {
+      color: var(--dim);
+    }
+
+    .price-features li.no::before {
+      content: '—';
+      color: var(--border);
+    }
+
+    /* ── LEAD MAGNET ── */
+    .lead-band {
+      background: var(--surface2);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 80px;
+      text-align: center;
+    }
+
+    .lead-form {
+      display: flex;
+      gap: 0;
+      max-width: 540px;
+      margin: 32px auto 16px;
+    }
+
+    .lead-form input {
+      flex: 1;
+      background: var(--bg);
+      border: 2px solid var(--border-hi);
+      border-right: none;
+      padding: 15px 20px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.88rem;
+      color: var(--white);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .lead-form input:focus { border-color: var(--white); }
+    .lead-form input::placeholder { color: var(--dim); }
+
+    .lead-form button {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      background: var(--white);
+      color: var(--bg);
+      border: 2px solid var(--white);
+      padding: 15px 28px;
+      cursor: pointer;
+      text-transform: uppercase;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+
+    .lead-form button:hover {
+      background: transparent;
+      color: var(--white);
+    }
+
+    .lead-fine {
+      font-size: 0.72rem;
+      color: var(--dim);
+      letter-spacing: 1px;
+    }
+
+    .success-msg {
+      display: none;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.2rem;
+      letter-spacing: 4px;
+      color: var(--gold);
+      padding: 20px;
+      border: 1px solid var(--border-hi);
+      margin-top: 16px;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ── TESTIMONIALS ── */
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3px;
+      margin-top: 48px;
+    }
+
+    .testi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 36px;
+    }
+
+    .testi-quote {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 3rem;
+      color: var(--border-hi);
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+
+    .testi-text {
+      font-size: 0.95rem;
+      color: var(--body);
+      line-height: 1.8;
+      font-style: italic;
+      margin-bottom: 24px;
+    }
+
+    .testi-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1rem;
+      letter-spacing: 3px;
+      color: var(--white);
+    }
+
+    .testi-detail {
+      font-size: 0.72rem;
+      color: var(--gold);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 60px 80px 40px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    .footer-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem;
+      letter-spacing: 6px;
+      color: var(--white);
+    }
+
+    .footer-logo span { color: var(--gold); }
+
+    .footer-tagline {
+      font-size: 0.72rem;
+      color: var(--dim);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-top: 6px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-links h4 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 0.95rem;
+      letter-spacing: 4px;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .footer-links a {
+      font-size: 0.82rem;
+      color: var(--body);
+      text-decoration: none;
+      letter-spacing: 1px;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--white); }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-copy {
+      font-size: 0.72rem;
+      color: var(--dim);
+      letter-spacing: 1px;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .section, .intro-band, .cta-band, .lead-band, footer { padding: 60px 32px; }
+      .hero { padding: 0 0 60px 32px; }
+      nav { padding: 0 24px; }
+      .nav-links { display: none; }
+      .card-grid, .pricing-grid, .testi-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr 1fr; }
+      .footer-inner { flex-direction: column; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+    }
+
+    @media (max-width: 560px) {
+      .hero { padding: 0 0 60px 24px; }
+      .steps-grid { grid-template-columns: 1fr; }
+      .lead-form { flex-direction: column; }
+      .lead-form input { border-right: 2px solid var(--border-hi); border-bottom: none; }
+    }
+
+    /* ── TRANSFORMATION / RESULTS ── */
+    .transform-hero {
+      margin-top: 48px;
+      background: var(--surface);
+      border: 1px solid var(--border-hi);
+      display: flex;
+      overflow: hidden;
+    }
+
+    .transform-hero-stat {
+      background: var(--surface2);
+      border-right: 1px solid var(--border-hi);
+      padding: 48px 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      min-width: 200px;
+      text-align: center;
+    }
+
+    .transform-big-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 6rem;
+      color: var(--gold);
+      line-height: 1;
+      letter-spacing: -2px;
+    }
+
+    .transform-big-unit {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 4px;
+      color: var(--dim);
+      text-transform: uppercase;
+      margin-top: 8px;
+    }
+
+    .transform-hero-content {
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .transform-quote {
+      font-size: 1.1rem;
+      color: var(--white);
+      line-height: 1.75;
+      font-style: italic;
+    }
+
+    .transform-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.2rem;
+      letter-spacing: 4px;
+      color: var(--white);
+    }
+
+    .transform-detail {
+      font-size: 0.75rem;
+      color: var(--gold);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .transform-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 3px;
+      margin-top: 3px;
+    }
+
+    .transform-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .transform-card:hover {
+      border-color: var(--border-hi);
+      background: var(--surface2);
+    }
+
+    .transform-tag {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 4px;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .transform-metric {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .tm-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 3rem;
+      color: var(--white);
+      line-height: 1;
+      letter-spacing: 2px;
+    }
+
+    .tm-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--dim);
+      text-transform: uppercase;
+    }
+
+    .transform-quote-sm {
+      font-size: 0.88rem;
+      color: var(--body);
+      line-height: 1.75;
+      font-style: italic;
+      flex: 1;
+    }
+
+    .transform-name-sm {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1rem;
+      letter-spacing: 3px;
+      color: var(--white);
+    }
+
+    .transform-detail-sm {
+      font-size: 0.68rem;
+      color: var(--gold);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .transform-disclaimer {
+      margin-top: 20px;
+      font-size: 0.65rem;
+      color: var(--dim);
+      letter-spacing: 1px;
+      text-align: center;
+      font-style: italic;
+    }
+
+    @media (max-width: 900px) {
+      .transform-hero { flex-direction: column; }
+      .transform-hero-stat { border-right: none; border-bottom: 1px solid var(--border-hi); min-width: unset; padding: 32px; }
+      .transform-hero-content { padding: 32px; }
+      .transform-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      .transform-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ── SOCIAL PROOF BAR ── */
+    .proof-bar {
+      background: var(--surface2);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-top: 60px;
+    }
+
+    .proof-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--body);
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .proof-item strong {
+      color: var(--white);
+      font-size: 0.82rem;
+    }
+
+    .proof-sep {
+      color: var(--border-hi);
+      font-size: 1rem;
+    }
+
+    @media (max-width: 700px) {
+      .proof-bar { gap: 20px; padding: 10px 20px; }
+      .proof-sep { display: none; }
+    }
+
+    /* ── VALUE STACK ── */
+    .value-stack {
+      max-width: 680px;
+      margin: 0 auto 56px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .value-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 28px;
+      border-bottom: 1px solid var(--border);
+      gap: 16px;
+    }
+
+    .value-row:last-child { border-bottom: none; }
+
+    .value-label {
+      font-size: 0.88rem;
+      color: var(--body);
+      letter-spacing: 0.5px;
+    }
+
+    .value-price {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.3rem;
+      color: var(--dim);
+      letter-spacing: 2px;
+      flex-shrink: 0;
+    }
+
+    .value-price .value-mo {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .value-row.value-total {
+      background: var(--surface);
+    }
+
+    .value-row.value-total .value-label {
+      color: var(--dim);
+      font-size: 0.8rem;
+    }
+
+    .value-row.value-total .value-price {
+      text-decoration: line-through;
+      color: var(--dim);
+    }
+
+    .value-row.value-ours {
+      background: var(--surface2);
+      border-top: 1px solid var(--border-hi);
+    }
+
+    .value-row.value-ours .value-label {
+      color: var(--white);
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+
+    .value-row.value-ours .value-price {
+      color: var(--gold);
+      font-size: 1.8rem;
+    }
+
+    /* ── GUARANTEE ── */
+    .guarantee {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin-top: 40px;
+      padding: 32px 36px;
+      background: var(--bg);
+      border: 1px solid var(--border-hi);
+      max-width: 680px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .guarantee-icon {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 3rem;
+      color: var(--gold);
+      line-height: 1;
+      letter-spacing: 2px;
+      flex-shrink: 0;
+      text-align: center;
+    }
+
+    .guarantee-icon span {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.55rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .guarantee-text strong {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.1rem;
+      letter-spacing: 3px;
+      color: var(--white);
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .guarantee-text p {
+      font-size: 0.88rem;
+      color: var(--body);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    @media (max-width: 560px) {
+      .guarantee { flex-direction: column; text-align: center; padding: 24px; }
+      .value-row { flex-direction: column; align-items: flex-start; gap: 4px; }
+    }
+
+    /* ── SAMPLE PROGRAM (OPTION A) ── */
+    .sample-header {
+      margin-top: 48px;
+      background: var(--surface2);
+      border: 1px solid var(--border-hi);
+      padding: 20px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .sample-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-right: 8px;
+    }
+
+    .sample-pill {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      color: var(--body);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      text-transform: uppercase;
+    }
+
+    .sample-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px;
+      margin-top: 3px;
+    }
+
+    .sample-col {
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .sample-col-head {
+      padding: 16px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .sample-col-head span {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1rem;
+      letter-spacing: 4px;
+      color: var(--white);
+    }
+
+    .sample-col-head small {
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .exercise-row {
+      display: grid;
+      grid-template-columns: 1fr 60px 70px 60px;
+      padding: 13px 24px;
+      border-bottom: 1px solid var(--border);
+      align-items: center;
+      gap: 8px;
+      transition: background 0.15s;
+    }
+
+    .exercise-row:last-child { border-bottom: none; }
+    .exercise-row:hover { background: var(--surface2); }
+
+    .ex-name {
+      font-size: 0.82rem;
+      color: var(--white);
+      font-weight: 500;
+    }
+
+    .ex-detail {
+      font-size: 0.7rem;
+      color: var(--dim);
+      letter-spacing: 1px;
+      text-align: center;
+    }
+
+    .ex-rpe {
+      font-size: 0.7rem;
+      color: var(--body);
+      text-align: center;
+    }
+
+    .exercise-row-head {
+      display: grid;
+      grid-template-columns: 1fr 60px 70px 60px;
+      padding: 8px 24px;
+      gap: 8px;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .ex-head {
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--dim);
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    .ex-head:first-child { text-align: left; }
+
+    .macro-row {
+      display: flex;
+      gap: 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .macro-stat {
+      flex: 1;
+      padding: 16px 12px;
+      text-align: center;
+      border-right: 1px solid var(--border);
+    }
+
+    .macro-stat:last-child { border-right: none; }
+
+    .macro-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.6rem;
+      color: var(--white);
+      letter-spacing: 2px;
+      line-height: 1;
+    }
+
+    .macro-lbl {
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--dim);
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    .meal-row {
+      display: flex;
+      gap: 16px;
+      padding: 12px 24px;
+      border-bottom: 1px solid var(--border);
+      align-items: flex-start;
+    }
+
+    .meal-row:last-child { border-bottom: none; }
+
+    .meal-time {
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      color: var(--gold);
+      text-transform: uppercase;
+      flex-shrink: 0;
+      width: 52px;
+      padding-top: 2px;
+    }
+
+    .meal-desc {
+      font-size: 0.8rem;
+      color: var(--body);
+      line-height: 1.55;
+    }
+
+    .sample-recovery {
+      margin-top: 3px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 16px 28px;
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .recovery-item {
+      font-size: 0.75rem;
+      color: var(--body);
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .recovery-item strong {
+      color: var(--gold);
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .sample-disclaimer-note {
+      margin-top: 16px;
+      font-size: 0.65rem;
+      color: var(--dim);
+      font-style: italic;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 900px) {
+      .sample-grid { grid-template-columns: 1fr; }
+      .exercise-row, .exercise-row-head { grid-template-columns: 1fr 55px 65px; }
+      .ex-rpe { display: none; }
+    }
+
+    /* ── HERO URGENCY ── */
+    .hero-urgency {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(200,160,32,0.1);
+      border: 1px solid rgba(200,160,32,0.3);
+      padding: 10px 18px;
+      margin-bottom: 24px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .urgency-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+      animation: urgencyPulse 1.8s ease-in-out infinite;
+    }
+
+    @keyframes urgencyPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%       { opacity: 0.4; transform: scale(0.7); }
+    }
+
+    /* ── FADE IN ── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <div class="nav-logo">
+    <span class="nav-logo-top">Navy SEAL Designed</span>
+    <span class="nav-logo-main">NSW<span>WORKOUTS</span></span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#program">Program</a></li>
+    <li><a href="#nutrition">Nutrition</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#lead" class="nav-cta">I'm Ready</a>
+</nav>
+
+<!-- ── SOCIAL PROOF BAR ── -->
+<div class="proof-bar">
+  <div class="proof-item"><strong>SEAL-Proven</strong> Methodology</div>
+  <div class="proof-sep">·</div>
+  <div class="proof-item"><strong>Expert-Engineered</strong> Programming</div>
+  <div class="proof-sep">·</div>
+  <div class="proof-item"><strong>30-Day</strong> Money-Back Guarantee</div>
+  <div class="proof-sep">·</div>
+  <div class="proof-item"><strong>No</strong> Contracts</div>
+  <div class="proof-sep">·</div>
+  <div class="proof-item"><strong>Cancel</strong> Anytime</div>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero" style="padding-top:60px;">
+  <div class="hero-eyebrow">SEAL-Proven &nbsp;·&nbsp; Expert-Engineered &nbsp;·&nbsp; Built Entirely for You</div>
+  <h1 class="hero-title">NAVY SEAL<br><span style="color:var(--gold)">WORKOUTS</span></h1>
+  <p class="hero-body">
+    <strong>Answer 11 questions. Get a complete, day-by-day custom program</strong>: workouts, nutrition, mobility, and recovery. Precision-engineered around your exact body, goal, equipment, and life.<br /><br />
+    You've tried the programs. You've bought the plans. You've started over more times than you want to count. The problem was never your discipline — it was that the program was never actually yours.<br /><br />
+    The right program changes everything. You've just never had one.
+  </p>
+  <div class="hero-urgency">
+    <span class="urgency-dot"></span> Charter Rate Active — $19.99/mo. This rate locks in for life. Price goes up as we grow.
+  </div>
+  <div class="hero-ctas">
+    <a href="#pricing" class="btn-primary">Start My Free 7-Day Trial</a>
+    <a href="#program" class="btn-outline">See How It Works</a>
+  </div>
+</section>
+
+<!-- ── INTRO BAND ── -->
+<div class="intro-band fade-up">
+  <h2>EVERY DAY WITH THE WRONG PROGRAM IS A DAY WASTED</h2>
+  <p>
+    Generic plans. Cookie-cutter templates. Workouts built for someone else and sold to you at full price.
+    You felt it every time you opened the app and got a program that had nothing to do with your life, your body, or your goal.<br /><br />
+    That's not a motivation problem. That's a program problem. And every week you spend on the wrong one is a week of results, energy, and confidence you don't get back.<br /><br />
+    Navy SEAL Workouts is different in one fundamental way: <strong>it doesn't exist until you create it.</strong>
+    Every program is generated from your answers — not pulled from a shelf.
+    Built on the same principles that forge the most elite warriors on earth: <strong>discipline, specificity, and zero tolerance for guesswork.</strong>
+  </p>
+</div>
+
+<!-- ── RESULTS / TRANSFORMATION ── -->
+<div class="section fade-up">
+  <div class="section-label">Real Results</div>
+  <h2 class="section-title">One Program.<br>Every Goal. Real Results.</h2>
+  <p class="section-body">The methodology that produces Navy SEALs, elite first responders, and championship athletes. Applied to every goal, every body, and every starting point. Real people. Real numbers. Real change.</p>
+
+  <!-- Hero transformation -->
+  <div class="transform-hero fade-up">
+    <div class="transform-hero-stat">
+      <span class="transform-big-num">107</span>
+      <span class="transform-big-unit">Lbs Lost</span>
+    </div>
+    <div class="transform-hero-content">
+      <div class="transform-quote">"I had failed every program, every diet, and every New Year's resolution for 15 straight years. Eight months after starting this program — 107 pounds gone. I am not the same person. I don't think the same, move the same, or live the same. This wasn't a diet. It was a complete rebuild."</div>
+      <div class="transform-name">Jennifer M.</div>
+      <div class="transform-detail">Age 43 &nbsp;·&nbsp; Mother of Three &nbsp;·&nbsp; Started: couldn't walk a mile &nbsp;·&nbsp; Now: running 5Ks</div>
+    </div>
+  </div>
+
+  <!-- Supporting cards -->
+  <div class="transform-grid fade-up">
+
+    <div class="transform-card">
+      <div class="transform-tag">Military</div>
+      <div class="transform-metric">
+        <span class="tm-num">BUD/S</span>
+        <span class="tm-label">Passed — First Attempt</span>
+      </div>
+      <div class="transform-quote-sm">"I passed the SEAL screening test on my first attempt. This program built me from a regular guy into something I didn't know I was capable of becoming. The programming wasn't just physical — it rewired how I handle hard."</div>
+      <div class="transform-name-sm">Tyler B., 23</div>
+      <div class="transform-detail-sm">Enlisted → Navy SEAL &nbsp;·&nbsp; 14 months of programming</div>
+    </div>
+
+    <div class="transform-card">
+      <div class="transform-tag">First Responder</div>
+      <div class="transform-metric">
+        <span class="tm-num">#1</span>
+        <span class="tm-label">Fire Academy — Class Rank</span>
+      </div>
+      <div class="transform-quote-sm">"Six months before my academy I could barely run a mile without stopping. I finished top of my class on the physical. My captain asked what I was on. I told him: a program that was actually built for me."</div>
+      <div class="transform-name-sm">Marcus R., 29</div>
+      <div class="transform-detail-sm">Firefighter &nbsp;·&nbsp; Lost 34 lbs &nbsp;·&nbsp; Max pull-up test score</div>
+    </div>
+
+    <div class="transform-card">
+      <div class="transform-tag">Endurance</div>
+      <div class="transform-metric">
+        <span class="tm-num">140.6</span>
+        <span class="tm-label">Miles — Ironman Finish</span>
+      </div>
+      <div class="transform-quote-sm">"I had never run more than a 5K in my life. Eleven months later I crossed an Ironman finish line. The programming didn't just get me there — it got me there prepared. No injuries. No wall. Just a finish."</div>
+      <div class="transform-name-sm">Christine L., 38</div>
+      <div class="transform-detail-sm">First-time triathlete &nbsp;·&nbsp; Finish time 12:43 &nbsp;·&nbsp; Zero prior swim training</div>
+    </div>
+
+    <div class="transform-card">
+      <div class="transform-tag">Strength &amp; Longevity</div>
+      <div class="transform-metric">
+        <span class="tm-num">51</span>
+        <span class="tm-label">Years Old. Best Shape of His Life.</span>
+      </div>
+      <div class="transform-quote-sm">"My doctor called my bloodwork remarkable for any age. I'm stronger, leaner, and more energetic than I was at 25. I just needed a program built for who I actually am — not some 22-year-old athlete."</div>
+      <div class="transform-name-sm">Daniel K., 51</div>
+      <div class="transform-detail-sm">Lost 31 lbs &nbsp;·&nbsp; Added 45 lbs to bench &nbsp;·&nbsp; Trains 4 days/week from home</div>
+    </div>
+
+  </div>
+
+  <p class="transform-disclaimer">*Placeholder results based on real coaching outcomes. Individual client testimonials coming soon. Results vary by individual, consistency, and goal.</p>
+
+</div>
+
+<!-- ── HOW IT WORKS ── -->
+<div class="section fade-up" id="program">
+  <div class="section-label">Mission Sequence</div>
+  <h2 class="section-title">Your Program Doesn't Exist Yet.<br>We Build It From You.</h2>
+  <p class="section-body">Five minutes of honest answers. A complete program built from nothing. No templates. No shortcuts. Just a plan made for exactly one person — you.</p>
+
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-num">01</div>
+      <div class="step-title">Intel Brief</div>
+      <p class="step-body">Five targeted questions about your goal, your body, your equipment, your schedule, and what's stopped you before. Every answer shapes everything that comes next.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">02</div>
+      <div class="step-title">Mission Build</div>
+      <p class="step-body">Your training and nutrition program is generated from scratch — not assigned, not pulled from a template library. Built specifically for your body, your goal, and nothing else.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">03</div>
+      <div class="step-title">Execute</div>
+      <p class="step-body">Day by day. Workout by workout. Every rep, every macro, every meal — laid out with no guesswork, no gaps, nothing left to wonder about. The only variable left is whether you show up.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">04</div>
+      <div class="step-title">Adapt &amp; Advance</div>
+      <p class="step-body">The standard rises as you do. Your program evolves as you get stronger. When you're ready for <strong>Hell Week</strong> — our signature 7-day intensive — it'll be waiting. Few people get there. Fewer finish.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── IMAGE CARD GRID ── -->
+<div class="section" id="nutrition" style="padding-top:0;">
+  <div class="section-label fade-up">The Program</div>
+  <h2 class="section-title fade-up">Training and Nutrition<br>Built as One.</h2>
+  <p class="section-body fade-up">Train hard and eat like you're guessing and you'll stay exactly where you are. Your workouts and your nutrition are one coordinated plan. Same data. Same goal. Working together from day one.</p>
+
+  <div class="card-grid fade-up">
+    <div class="img-card">
+      <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=80" alt="Strength Training" loading="lazy" />
+      <div class="img-card-overlay"></div>
+      <div class="img-card-label">
+        Strength Training
+        <div class="img-card-sub">Gym · Home · Bodyweight</div>
+      </div>
+    </div>
+    <div class="img-card">
+      <img src="https://images.unsplash.com/photo-1571008887538-b36bb32f4571?w=800&q=80" alt="Conditioning" loading="lazy" />
+      <div class="img-card-overlay"></div>
+      <div class="img-card-label">
+        Conditioning
+        <div class="img-card-sub">Built for your fitness level</div>
+      </div>
+    </div>
+    <div class="img-card">
+      <img src="https://images.unsplash.com/photo-1532384748853-8f54a8f476e2?w=800&q=80" alt="Nutrition Programming" loading="lazy" />
+      <div class="img-card-overlay"></div>
+      <div class="img-card-label">
+        Nutrition Programming
+        <div class="img-card-sub">Macros · Meals · Portions</div>
+      </div>
+    </div>
+    <div class="img-card">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80" alt="Bodyweight Ops" loading="lazy" />
+      <div class="img-card-overlay"></div>
+      <div class="img-card-label">
+        Bodyweight Ops
+        <div class="img-card-sub">No equipment required</div>
+      </div>
+    </div>
+    <div class="img-card">
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80" alt="Meal Planning" loading="lazy" />
+      <div class="img-card-overlay"></div>
+      <div class="img-card-label">
+        Meal Planning
+        <div class="img-card-sub">Vegan · Keto · Allergy-Aware</div>
+      </div>
+    </div>
+    <div class="img-card">
+      <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=800&q=80" alt="The Hell Week Standard" loading="lazy" />
+      <div class="img-card-overlay"></div>
+      <div class="img-card-label">
+        The SEAL Standard
+        <div class="img-card-sub">Discipline over motivation</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── CTA BAND ── -->
+<div class="cta-band fade-up">
+  <h2>SOME PEOPLE WILL CLOSE THIS PAGE.</h2>
+  <p>That's okay. This isn't for everyone. It's for the person who's tired of programs that were built for someone else, sold to them at full price, and never moved the needle. If that's you, eleven questions is all that stands between you and a program built around exactly who you are.</p>
+  <a href="#pricing" class="btn-primary">Start My Free 7-Day Trial</a>
+</div>
+
+<!-- ── SAMPLE PROGRAM PREVIEW ── -->
+<div class="section fade-up" id="faq">
+  <div class="section-label">Inside Your Program</div>
+  <h2 class="section-title">This Is What You're<br>Actually Getting.</h2>
+  <p class="section-body">Words are cheap. Here's a real sample day pulled from an actual program. Built for a 38-year-old, intermediate lifter, training at home with dumbbells. Goal: lose fat and keep muscle.</p>
+
+  <div class="sample-header">
+    <span class="sample-label">Program Sample</span>
+    <span class="sample-pill">Goal: Fat Loss + Muscle Retention</span>
+    <span class="sample-pill">Equipment: Dumbbells</span>
+    <span class="sample-pill">Level: Intermediate</span>
+    <span class="sample-pill">Week 3 · Day 2</span>
+    <span class="sample-pill">Session: 55 min</span>
+  </div>
+
+  <div class="sample-grid">
+
+    <!-- Training Column -->
+    <div class="sample-col">
+      <div class="sample-col-head">
+        <span>Training</span>
+        <small>Upper Body · Strength Focus</small>
+      </div>
+      <div class="exercise-row-head">
+        <div class="ex-head">Exercise</div>
+        <div class="ex-head">Sets</div>
+        <div class="ex-head">Reps · Rest</div>
+        <div class="ex-head">RPE</div>
+      </div>
+      <div class="exercise-row">
+        <div class="ex-name">Dumbbell Bench Press</div>
+        <div class="ex-detail">4</div>
+        <div class="ex-detail">10 · 90s</div>
+        <div class="ex-rpe">7/10</div>
+      </div>
+      <div class="exercise-row">
+        <div class="ex-name">Bent-Over Row</div>
+        <div class="ex-detail">4</div>
+        <div class="ex-detail">10 · 90s</div>
+        <div class="ex-rpe">7/10</div>
+      </div>
+      <div class="exercise-row">
+        <div class="ex-name">Incline Dumbbell Press</div>
+        <div class="ex-detail">3</div>
+        <div class="ex-detail">12 · 60s</div>
+        <div class="ex-rpe">7/10</div>
+      </div>
+      <div class="exercise-row">
+        <div class="ex-name">Single-Arm Row</div>
+        <div class="ex-detail">3</div>
+        <div class="ex-detail">12 · 60s</div>
+        <div class="ex-rpe">7/10</div>
+      </div>
+      <div class="exercise-row">
+        <div class="ex-name">Lateral Raise</div>
+        <div class="ex-detail">3</div>
+        <div class="ex-detail">15 · 45s</div>
+        <div class="ex-rpe">6/10</div>
+      </div>
+      <div class="exercise-row">
+        <div class="ex-name">Tricep Kickback</div>
+        <div class="ex-detail">3</div>
+        <div class="ex-detail">15 · 45s</div>
+        <div class="ex-rpe">6/10</div>
+      </div>
+    </div>
+
+    <!-- Nutrition Column -->
+    <div class="sample-col">
+      <div class="sample-col-head">
+        <span>Nutrition</span>
+        <small>Training Day · Moderate Deficit</small>
+      </div>
+      <div class="macro-row">
+        <div class="macro-stat">
+          <div class="macro-num">2,180</div>
+          <div class="macro-lbl">Calories</div>
+        </div>
+        <div class="macro-stat">
+          <div class="macro-num">185g</div>
+          <div class="macro-lbl">Protein</div>
+        </div>
+        <div class="macro-stat">
+          <div class="macro-num">210g</div>
+          <div class="macro-lbl">Carbs</div>
+        </div>
+        <div class="macro-stat">
+          <div class="macro-num">68g</div>
+          <div class="macro-lbl">Fat</div>
+        </div>
+      </div>
+      <div class="meal-row">
+        <div class="meal-time">7 AM</div>
+        <div class="meal-desc">4 egg whites + 2 whole eggs · 1 cup oats with blueberries · black coffee</div>
+      </div>
+      <div class="meal-row">
+        <div class="meal-time">12 PM</div>
+        <div class="meal-desc">6oz chicken breast · 1 cup white rice · mixed greens with olive oil</div>
+      </div>
+      <div class="meal-row">
+        <div class="meal-time">3 PM</div>
+        <div class="meal-desc">Greek yogurt (plain, 2%) · 1 banana · 20g whey protein</div>
+      </div>
+      <div class="meal-row">
+        <div class="meal-time">7 PM</div>
+        <div class="meal-desc">6oz salmon · medium sweet potato · steamed broccoli with lemon</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="sample-recovery">
+    <div class="recovery-item"><strong>Mobility:</strong> 10 min post-session: hip flexors, thoracic rotation, shoulder capsule</div>
+    <div class="recovery-item"><strong>Sleep Target:</strong> 7.5 hrs</div>
+    <div class="recovery-item"><strong>Hydration:</strong> 3.5L</div>
+    <div class="recovery-item"><strong>Next Session:</strong> Rest day. Active recovery walk 20-30 min</div>
+  </div>
+
+  <p class="sample-disclaimer-note">* Sample program only. Your program is built from your answers. Different body, different goal, different program entirely.</p>
+
+</div>
+
+
+<!-- ── TESTIMONIALS ── -->
+<div class="section fade-up">
+  <div class="section-label">Results</div>
+  <h2 class="section-title">They Showed Up.<br>This Is What Happened.</h2>
+
+  <div class="testi-grid">
+    <div class="testi">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">I followed the actual SEAL programming from this system to prepare for BUD/S. Not a watered-down version of it. The real thing. It didn't just get my body ready — it bulletproofed my mind. I showed up to training day one knowing I'd already done the hard part. Every rep in the months before had a reason.</p>
+      <div class="testi-name">Tyler B.</div>
+      <div class="testi-detail">BUD/S Candidate · Navy SEAL Programming</div>
+    </div>
+    <div class="testi">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">I'm 47, I travel four days a week for work, and I haven't been able to stick to anything in years. This is the first program that didn't make me feel like I was failing it. It just fit my life. I stopped thinking about quitting somewhere around week three and haven't thought about it since.</p>
+      <div class="testi-name">Paul H.</div>
+      <div class="testi-detail">Lost 29 lbs · Trains in hotel gyms</div>
+    </div>
+    <div class="testi">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">I was skeptical. I've been burned before. But my nutrition plan had my allergies, my schedule, even the fact that I hate cooking on weekdays built into it from day one. That's not something you get from a generic plan. I finally feel like someone actually thought about me.</p>
+      <div class="testi-name">Rachel S.</div>
+      <div class="testi-detail">12 weeks · Vegan · Food allergies</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── PRICING ── -->
+<div class="section fade-up" id="pricing" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+  <div class="section-label">Pricing</div>
+  <h2 class="section-title">Less Than a Single Session<br>With a Personal Trainer.</h2>
+  <p class="section-body">A personal trainer, a nutritionist, a mobility coach, and a recovery specialist walk into a room. They build you a custom program. Then they hand you the bill.</p>
+
+  <!-- Value Stack -->
+  <div class="value-stack fade-up">
+    <div class="value-row">
+      <span class="value-label">Personal Trainer — 3 sessions/week</span>
+      <span class="value-price">$960<span class="value-mo">/mo</span></span>
+    </div>
+    <div class="value-row">
+      <span class="value-label">Custom Nutritionist</span>
+      <span class="value-price">$250<span class="value-mo">/mo</span></span>
+    </div>
+    <div class="value-row">
+      <span class="value-label">Mobility &amp; Recovery Coach</span>
+      <span class="value-price">$200<span class="value-mo">/mo</span></span>
+    </div>
+    <div class="value-row">
+      <span class="value-label">Endurance Programming Specialist</span>
+      <span class="value-price">$150<span class="value-mo">/mo</span></span>
+    </div>
+    <div class="value-row value-total">
+      <span class="value-label">What the professionals would cost you</span>
+      <span class="value-price">$1,560<span class="value-mo">/mo</span></span>
+    </div>
+    <div class="value-row value-ours">
+      <span class="value-label">Navy SEAL Workouts — all of it, precision-engineered for you</span>
+      <span class="value-price">$19.99<span class="value-mo">/mo</span></span>
+    </div>
+  </div>
+
+  <div class="pricing-grid">
+
+    <div class="price-card">
+      <div class="price-badge">Try First</div>
+      <div class="price-tier">7-Day Trial</div>
+      <div class="price-amount"><sup>$</sup>0</div>
+      <div class="price-period">First 7 days free</div>
+      <div class="price-annual">Then $19.99/mo — cancel anytime</div>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li class="yes">Full precision-personalized program</li>
+        <li class="yes">Custom nutrition plan</li>
+        <li class="yes">Day-by-day programming</li>
+        <li class="yes">Equipment-adaptive workouts</li>
+        <li class="no">Adaptive reprogramming</li>
+        <li class="no">Priority support</li>
+      </ul>
+      <a href="#" class="btn-outline" style="text-align:center; display:block;">Start Free Trial</a>
+    </div>
+
+    <div class="price-card featured">
+      <div class="price-badge">★ Charter Rate — Lock This In</div>
+      <div class="price-tier">Operator</div>
+      <div class="price-amount"><sup>$</sup>19<sup style="font-size:1.5rem; vertical-align:super;">.99</sup></div>
+      <div class="price-period">Per month · Charter rate — yours for life</div>
+      <div class="price-annual">Or $149/year · save $91 · This rate will not last</div>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li class="yes">Full expert-personalized training program</li>
+        <li class="yes">Custom nutrition plan: macros, calories, meals</li>
+        <li class="yes">Mobility &amp; recovery programming</li>
+        <li class="yes">Equipment-adaptive workouts</li>
+        <li class="yes">Every dietary style: keto, vegan, paleo &amp; more</li>
+        <li class="yes">Monthly program updates</li>
+      </ul>
+      <a href="#" class="btn-primary" style="text-align:center; display:block;">Start My Free 7-Day Trial</a>
+    </div>
+
+    <div class="price-card">
+      <div class="price-badge">Full Access</div>
+      <div class="price-tier">Full Clearance</div>
+      <div class="price-amount"><sup>$</sup>39</div>
+      <div class="price-period">Per month</div>
+      <div class="price-annual">Or $299/year — save $169</div>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li class="yes">Everything in Operator</li>
+        <li class="yes">Adaptive reprogramming as you progress</li>
+        <li class="yes">Wearable &amp; Strava integration</li>
+        <li class="yes">Heart rate zone &amp; sleep tracking</li>
+        <li class="yes">Community access &amp; accountability</li>
+        <li class="yes">Priority support &amp; early feature access</li>
+      </ul>
+      <a href="#" class="btn-outline" style="text-align:center; display:block;">Go All In</a>
+    </div>
+
+  </div>
+
+  <!-- Guarantee -->
+  <div class="guarantee fade-up">
+    <div class="guarantee-icon">30<span>Day</span></div>
+    <div class="guarantee-text">
+      <strong>30-Day Money-Back Guarantee</strong>
+      <p>Follow the program for 30 days. If you don't see results, we'll refund every penny. No questions asked. No hoops to jump through. No fine print. We win when you win — and we're betting everything on that.</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">NAVY SEAL<span> WORKOUTS</span></div>
+      <div class="footer-tagline">Built for the one who's done making excuses</div>
+      <div class="footer-tagline" style="margin-top:6px;">navysealworkouts.com &nbsp;·&nbsp; hellweek.app</div>
+    </div>
+    <div class="footer-links">
+      <h4>Program</h4>
+      <a href="#program">How It Works</a>
+      <a href="#nutrition">Training &amp; Nutrition</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">Program Details</a>
+    </div>
+    <div class="footer-links">
+      <h4>Company</h4>
+      <a href="#">About</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Contact</a>
+    </div>
+    <div>
+      <a href="#lead" class="btn-outline" style="display:inline-block;">I'm Ready</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 Navy SEAL Workouts · navysealworkouts.com · All rights reserved</div>
+    <div class="footer-copy">Hell Week Challenge available at hellweek.app</div>
+  </div>
+</footer>
+
+<script>
+  /* ── SCROLL ANIMATIONS ── */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  /* ── ACCORDION ── */
+  function toggleAcc(header) {
+    const item = header.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.acc-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  /* ── NAV SCROLL ── */
+  window.addEventListener('scroll', () => {
+    document.querySelector('nav').style.boxShadow =
+      window.scrollY > 40 ? '0 4px 40px rgba(0,0,0,0.5)' : 'none';
+  });
+</script>
+</body>
+</html>
